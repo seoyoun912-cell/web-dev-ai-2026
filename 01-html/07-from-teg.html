@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>기본 폼</h2>
+    <form action="" method="get">
+        <!-- form : 입력값을 묶어서 전송하는 영역 -->
+    </form> <label for=""></label>
+         <label for="search">검색</label>
+         <input 
+         type="text" 
+         id="search"
+         name="keyword"
+         placeholder="키워드를 입력해주세요"
+         />
+         <input type="submit" value="검색"/>
+    </form>
+
+    <h2>회원가입</h2>
+    <form action="" method="post">
+        아이디 <input type="text" name="id" /><br />
+        비밀번호 <input type="text" name="password"/>
+        <input type="submit" valur="가입">
+    </form>
+    
+        <h2>회원가입</h2>
+    <form action="" method="post">
+        아이디 <input type="text" name="id" required/><br />
+        비밀번호 <input type="password" name="password"/>
+        <button type="reset">초기화</button>
+        <button type="submit">가입</button>>
+    </form>
+
+    <h2>선택 입력</h2>
+    <!-- radio : 하나만 선택, checkbox : 여러 개 선택 / name : 전송될 "키" -->
+    <form action="">
+        <ㅣ>
+            <legend>성별</legend>
+            <label><input type="radio" name="gender" value="male"/> 남자</label>
+            <input type="radio" id="female" name="gender" />
+            <label for="female">여자</label>
+        </fieldset>
+        </fieldset>
+        <legend>취미</legend>
+        <label><input type="checkbox" name="hobby" value="music" /> 음악</label>
+         <label><input type="checkbox" name="hobby" value="music" /> 게임</label>
+        <button type="submit">전송</button>
+    </form>
+
+    <h2>선택 목록과 여러 줄 입력</h2>
+    <form action="">
+        국적
+        <!-- select는 option 목록에서 선택 -->
+        <select name="national">
+            <option disabled selected>선택해주세요</option>
+            <option value="한국">한국</option>
+            <option value="일본">일본</option>
+            <option value="중국">중국</option>
+        </select>
+        <br /><br />
+        메모
+        <textarea name="" id=""></textarea>
+        <button type="submit">전송</button>
+        </form>
+
+        <h2>파일 업로드</h2>
+        <form action="">
+            <!-- accept : 허용 파일 타입, multiple : 다중 선택 -->
+            <input type="file" accept="image/*" multiple/>
+            <button type="submit">전송</button>
+        </form>
+
+        <h2>추가 입력 타입</h2>
+        <from action="">
+            이메일 <input type="email" required/><br /> 
+            <!-- required가 있으면 이메일은 @ 포함해서 적어달라고 뜸 -->
+            전화번호 <input type="tel" required/><br /> 
+            <!-- required는 전화번호에 굳이 필요없긴 하지만 입력 / tel 사용용도는 모바일에서 번호패드 ㄸ는 용-->
+            날짜 <input type="date" /><br />
+            날짜 <input type="datetime-local" /><br /> 
+            <!-- date는 날짜만 적을 수 있고 datetime-local은 날짜 시간 다 적을 수 있음 -->
+            시간 <input type="time" />
+            <button type="submit">전송</button>
+        </from>
+</body>
+</html>

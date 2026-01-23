@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>주문하기</h2>
+        <from action="">
+            고객명 <input type="name" required/><br /><br />
+            전화번호 <input type="tel" required/><br /><br />
+            이메일 <input type="email" required/><br /><br />
+</from>
+
+ <form action="">
+
+            <legend>피자 사이즈</legend>
+            <label><input type="radio" name="size" value="Small"/> Small</label>
+            <input type="radio" id="Medium" name="size" />
+            <label for="Medium">Medium</label>
+            <input type="radio" id="Large" name="size" />
+            <label for="Large">Large</label>
+        </fieldset>
+
+        </fieldset>
+        <legend>토핑 선택</legend>
+        <label><input type="checkbox" name="토핑 선택" value="베이컨" /> 베이컨</label>
+        <label><input type="checkbox" name="토핑 선택" value="치즈" /> 치즈</label>
+        <label><input type="checkbox" name="토핑 선택" value="양파" /> 양파</label>
+        <label><input type="checkbox" name="토핑 선택" value="버섯" /> 버섯</label>
+    </form>
+    <br />
+<from action="">
+희망 배송 시간 <input type="time" /><br />
+<br />
+
+        배송 시 요청사항
+        <textarea name="request" style="resize: none;"
+        placeholder="내용을 입력하세요.">
+</textarea>
+        </form>
+
+        <br /><br />
+        <button type="submit">주문하기</button>
+        </form>
+</body>
+</html>
